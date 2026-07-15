@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Juno self-learning health pipeline</title>
+  <desc id="desc">Ten-stage privacy-aware pipeline linking conversation, health, and environmental context to explainable user-controlled insights.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071726"/><stop offset="0.52" stop-color="#0b2030"/><stop offset="1" stop-color="#102b35"/></linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#78e6cb"/><stop offset="1" stop-color="#a8f0ff"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173848"/><stop offset="1" stop-color="#102b38"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#00101a" flood-opacity="0.4"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5acfb8"/></marker>
+    <style>
+      .eyebrow{font:700 18px ui-sans-serif,system-ui,-apple-system;letter-spacing:4px;fill:#78e6cb}
+      .title{font:800 52px ui-sans-serif,system-ui,-apple-system;letter-spacing:-2px;fill:white}
+      .subtitle{font:400 23px ui-sans-serif,system-ui,-apple-system;fill:#a9c2cd}
+      .stage{font:700 18px ui-sans-serif,system-ui,-apple-system;fill:white}
+      .detail{font:400 14px ui-sans-serif,system-ui,-apple-system;fill:#a9c2cd}
+      .number{font:800 14px ui-sans-serif,system-ui,-apple-system;fill:#071726;text-anchor:middle;dominant-baseline:middle}
+      .tag{font:700 13px ui-sans-serif,system-ui,-apple-system;letter-spacing:1px;fill:#071726;text-anchor:middle}
+      .footer{font:500 15px ui-sans-serif,system-ui,-apple-system;fill:#88a7b4}
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1380" cy="90" r="220" fill="#167665" opacity="0.13"/>
+  <circle cx="180" cy="790" r="260" fill="#2f6f8c" opacity="0.1"/>
+  <path d="M0 225 C360 165 500 285 850 210 C1150 145 1320 220 1600 155" fill="none" stroke="#64dcc4" stroke-opacity="0.08" stroke-width="2"/>
+  <text x="92" y="76" class="eyebrow">JUNO · PERSONAL HEALTH INTELLIGENCE</text>
+  <text x="92" y="142" class="title">From lived experience to explainable insight</text>
+  <text x="92" y="185" class="subtitle">A consented, within-person learning loop for chat, symptoms, health records, and environmental context.</text>
+  <g transform="translate(1240 88)"><rect width="264" height="52" rx="26" fill="url(#hero)"/><text x="132" y="33" class="tag">CORRELATION ≠ CAUSE</text></g>
+  <g stroke="#5acfb8" stroke-width="3" stroke-opacity="0.65" fill="none" marker-end="url(#arrow)">
+    <path d="M342 359 H372"/><path d="M642 359 H672"/><path d="M942 359 H972"/><path d="M1242 359 H1272"/>
+    <path d="M1407 438 V489 H1377"/>
+    <path d="M1272 578 H1242"/><path d="M972 578 H942"/><path d="M672 578 H642"/><path d="M372 578 H342"/>
+  </g>
+  <g filter="url(#shadow)">
+    <g transform="translate(72 276)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#285162"/><circle cx="34" cy="34" r="19" fill="#78e6cb"/><text x="34" y="35" class="number">01</text><text x="24" y="82" class="stage">Consent and scope</text><text x="24" y="112" class="detail">Purpose · permissions</text><text x="24" y="135" class="detail">retention · revocation</text></g>
+    <g transform="translate(372 276)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#285162"/><circle cx="34" cy="34" r="19" fill="#78e6cb"/><text x="34" y="35" class="number">02</text><text x="24" y="82" class="stage">Conversation extraction</text><text x="24" y="112" class="detail">Explicit facts only</text><text x="24" y="135" class="detail">source spans preserved</text></g>
+    <g transform="translate(672 276)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#285162"/><circle cx="34" cy="34" r="19" fill="#78e6cb"/><text x="34" y="35" class="number">03</text><text x="24" y="82" class="stage">Temporal normalization</text><text x="24" y="112" class="detail">“Last night” → interval</text><text x="24" y="135" class="detail">same-day + lagged windows</text></g>
+    <g transform="translate(972 276)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#285162"/><circle cx="34" cy="34" r="19" fill="#78e6cb"/><text x="34" y="35" class="number">04</text><text x="24" y="82" class="stage">Personal ontology</text><text x="24" y="112" class="detail">“Crashed” · “foggy” · “flare”</text><text x="24" y="135" class="detail">meaning follows the user</text></g>
+    <g transform="translate(1272 276)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#285162"/><circle cx="34" cy="34" r="19" fill="#78e6cb"/><text x="34" y="35" class="number">05</text><text x="24" y="82" class="stage">Context alignment</text><text x="24" y="112" class="detail">Sleep · activity · weather</text><text x="24" y="135" class="detail">medication · stress · cycle</text></g>
+    <g transform="translate(1272 497)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#285162"/><circle cx="34" cy="34" r="19" fill="#a8f0ff"/><text x="34" y="35" class="number">06</text><text x="24" y="82" class="stage">Baseline model</text><text x="24" y="112" class="detail">Compare me with me</text><text x="24" y="135" class="detail">robust ranges + missingness</text></g>
+    <g transform="translate(972 497)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#285162"/><circle cx="34" cy="34" r="19" fill="#a8f0ff"/><text x="34" y="35" class="number">07</text><text x="24" y="82" class="stage">Association ranking</text><text x="24" y="112" class="detail">Repeated observations</text><text x="24" y="135" class="detail">effect · stability · lag</text></g>
+    <g transform="translate(672 497)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#f2a890" stroke-opacity="0.7"/><circle cx="34" cy="34" r="19" fill="#ffb49d"/><text x="34" y="35" class="number">08</text><text x="24" y="82" class="stage">Safety and evidence gate</text><text x="24" y="112" class="detail">Minimum N · uncertainty</text><text x="24" y="135" class="detail">red flags bypass insights</text></g>
+    <g transform="translate(372 497)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#285162"/><circle cx="34" cy="34" r="19" fill="#a8f0ff"/><text x="34" y="35" class="number">09</text><text x="24" y="82" class="stage">Insight delivery</text><text x="24" y="112" class="detail">Evidence-first chat card</text><text x="24" y="135" class="detail">clinician-ready summary</text></g>
+    <g transform="translate(72 497)"><rect width="270" height="162" rx="20" fill="url(#card)" stroke="#78e6cb" stroke-opacity="0.8"/><circle cx="34" cy="34" r="19" fill="#78e6cb"/><text x="34" y="35" class="number">10</text><text x="24" y="82" class="stage">Feedback loop</text><text x="24" y="112" class="detail">Confirm · reject · uncertain</text><text x="24" y="135" class="detail">learn language + ranking</text></g>
+  </g>
+  <path d="M207 659 V718 H1405 V676" fill="none" stroke="#78e6cb" stroke-width="3" stroke-dasharray="8 10" stroke-opacity="0.65" marker-end="url(#arrow)"/>
+  <g transform="translate(456 700)"><rect width="690" height="82" rx="41" fill="#0a1d28" stroke="#78e6cb" stroke-opacity="0.5"/><text x="345" y="34" text-anchor="middle" class="stage">The person remains the authority on their own experience.</text><text x="345" y="59" text-anchor="middle" class="detail">Every insight includes evidence, uncertainty, provenance, and a correction path.</text></g>
+  <g transform="translate(92 840)"><circle cx="8" cy="-5" r="8" fill="#78e6cb" filter="url(#glow)"/><text x="30" y="0" class="footer">Marshall Gould · @MarshallBear1 · github.com/MarshallBear1/juno-self-learning-health-pipeline</text></g>
+  <text x="1508" y="840" text-anchor="end" class="footer">Reference architecture · July 2026</text>
+</svg>

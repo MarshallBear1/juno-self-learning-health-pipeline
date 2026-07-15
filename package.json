@@ -1,0 +1,10 @@
+{
+  "name": "juno-self-learning-health-pipeline",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A privacy-aware reference architecture for linking environmental factors and symptoms in Juno.",
+  "scripts": {
+    "test": "node tests/validate.mjs"
+  },
+  "license": "MIT"
+}
